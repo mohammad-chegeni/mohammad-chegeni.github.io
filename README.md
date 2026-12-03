@@ -1,2 +1,2 @@
-# Acadmy-Mohammad-Chegeni.github.io
+# mohammad-chegeni.github.io
 My personal academic website
